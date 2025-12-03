@@ -1,0 +1,34 @@
+{
+    "name": "MyActions",
+    "maps": [
+        {
+            "name": "Ball",
+            "id": "ce5d9327-b817-432e-897f-b4bb86887726",
+            "actions": [
+                {
+                    "name": "Lanzar",
+                    "type": "Button",
+                    "id": "ca6bd702-4208-4895-8657-dedf17012532",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "927542e3-1d87-4e08-a4dc-2246ddb81b22",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Lanzar",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
